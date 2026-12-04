@@ -1,34 +1,33 @@
-# Hi, I'm Sureshkumar Palanisamy 👋
-### AWS Cloud & DevOps Engineer | Linux & Containerization Enthusiast
+<div align="center">
 
-Building automated, fault-tolerant cloud infrastructure, containerized microservices, and CI/CD pipelines. Based in Chennai, India.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Suresh+Kumar+P+%7C+AWS+Cloud+%26+DevOps+Engineer;Building+Fault-Tolerant+Cloud+%26+Container+Architectures;CI%2FCD+Pipelines+%E2%80%A2+Python+Boto3+%E2%80%A2+Prometheus+%26+Grafana" alt="Typing SVG" />
 
----
+<p align="center">
+  <a href="https://sureshkumar0409.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Live_Executive_Portfolio-sureshkumar0409.github.io-0284C7?style=for-the-badge&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/suresh-kumar-p-31a396439" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:kr4760382@gmail.com">
+    <img src="https://img.shields.io/badge/Email-kr4760382@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-### 🛠️ Cloud & DevOps Tech Stack
-
-- **AWS Core & Networking:** EC2, VPC (Subnets, NAT, IGW), S3, IAM, Application & Network Load Balancers (ALB/NLB), Auto Scaling, Route 53, CloudFront
-- **Serverless & Monitoring:** Lambda, EventBridge, CloudWatch, SNS, SQS, Elastic Beanstalk, CloudFormation
-- **Containers & Web Servers:** Docker, Docker Compose, Nginx (Reverse Proxy & Load Balancing), Apache (`httpd`), cAdvisor
-- **OS, Networking & VCS:** Linux (Ubuntu, Amazon Linux 2023), Bash Scripting, Tailscale VPN, Git, GitHub
-- **Databases:** MySQL, Amazon RDS, DynamoDB
-
----
-
-### 🚀 Featured Cloud & DevOps Projects
-
-1. **[Multi-Container Reverse Proxy & Monitoring Stack](#)** — Production-grade Docker Compose setup with Nginx load balancing, Apache backends, and real-time cAdvisor container metrics.
-2. **[Automated Linux & AWS Maintenance Scripts](#)** — Bash automation for Docker image/volume pruning, EC2 disk health alerts, and automated S3 log backups.
-3. **[Production 3-Tier AWS VPC Architecture](#)** — Highly available multi-AZ VPC design with Public/Private subnets, Bastion host, ALB, and Auto Scaling.
+</div>
 
 ---
 
-### 📊 GitHub Activity & Contributions
+### ⚡ Engineering Focus & Architecture Philosophy
 
-![Sureshkumar's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sureshkumar0409&show_icons=true&theme=tokyonight&hide_border=true)
-
----
-
-### 🤝 Connect With Me
-- **LinkedIn:** [linkedin.com/in/suresh-kumar-p-31a396439](https://www.linkedin.com/in/suresh-kumar-p-31a396439)
-- **GitHub:** [github.com/Sureshkumar0409](https://github.com/Sureshkumar0409)
+```yaml
+engineer: "Suresh Kumar P"
+location: "Chennai, Tamil Nadu, India"
+portfolio: "[https://sureshkumar0409.github.io/](https://sureshkumar0409.github.io/)"
+core_domains:
+  - "High-Availability AWS Infrastructure (EC2, VPC, ALB/NLB, Auto Scaling, RDS, DynamoDB)"
+  - "Multi-Container Docker Orchestration & Nginx Reverse Proxy Zero-Downtime Failover"
+  - "Automated CI/CD Delivery Pipelines (GitHub Actions & Jenkins)"
+  - "Full-Stack Observability & Self-Healing Systems (Prometheus, Grafana, cAdvisor, Bash)"
+  - "Infrastructure & Cost Automation (Python Boto3 SDK, AWS CLI, Linux Cron)"
+published_research: "IoT Cold Chain Telemetry System — CIETM-2026 National Conference (ISBN: 978-81-973273-0-8)"
