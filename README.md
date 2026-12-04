@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT_DIRECTLY-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:kr4760382@gmail.com">
-    <img src="https://img.shields.io/badge/DIRECT_MAIL-kr4760382@gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/DIRECT_MAIL-surensuresh0409@gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Sureshkumar0409&label=PROFILE+VIEWS&color=4f46e5&style=for-the-badge" alt="Profile Views" />
 </p>
